@@ -8,7 +8,7 @@ Desarrollador de apps y juegos. Hago apps Android, web con PHP/JavaScript y jueg
 |---|---|---|
 | **Bidea** | App Android para bici, running, trail, fuerza y alimentación | [Releases](https://github.com/Markelcss/bidea-releases) |
 | **Bidea Indoor** | Versión indoor de Bidea (beta) | [Releases](https://github.com/Markelcss/bidea-indoor-releases) |
-| **Clipr** | <!-- TODO: una frase sobre qué hace Clipr --> | [Instaladores](https://github.com/Markelcss/clipr-releases) |
+| **Clipr** | App para grabar clips de vídeo de 30, 60 o 90 segundos, pensada para GTA Roleplay | [Instaladores](https://github.com/Markelcss/clipr-releases) |
 
 ## 🎮 Juegos
 
