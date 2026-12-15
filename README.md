@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" alt="MarkelCSS" width="320">
+</p>
+
 # Hola, soy Markel 👋
 
 Desarrollador de apps y juegos. Hago apps Android, web con PHP/JavaScript y juegos en Unity.
