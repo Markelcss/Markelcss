@@ -14,11 +14,11 @@ Desarrollador de apps y juegos. Hago apps Android, web con PHP/JavaScript y jueg
 | **Bidea Indoor** | Versión indoor de Bidea (beta) | [Releases](https://github.com/Markelcss/bidea-indoor-releases) |
 | **Clipr** | App para grabar clips de vídeo de 30, 60 o 90 segundos, pensada para GTA Roleplay | [Instaladores](https://github.com/Markelcss/clipr-releases) |
 
-## 🎮 Juegos
+## 📚 Otros proyectos
 
-- [Space Invaders (Unity 2D)](https://github.com/Markelcss/Space-Invaders-Unity2D)
-- [Asteroids](https://github.com/Markelcss/ASTEROIS)
-- [Juegalmi](https://github.com/Markelcss/Juegalmi) (PHP)
+- [Juegalmi](https://github.com/Markelcss/Juegalmi): tienda web de videojuegos (PHP y MySQL)
+- [Almitech](https://github.com/Markelcss/Reto2): tienda web de dispositivos con configurador (PHP y JS)
+- [AppAlmi](https://github.com/Markelcss/AppAlmi): app Android con Room y Google Maps (Java)
 
 ## 🛠️ Tecnologías
 
