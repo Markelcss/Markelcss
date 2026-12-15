@@ -1,0 +1,29 @@
+# Hola, soy Markel 👋
+
+Desarrollador de apps y juegos. Hago apps Android, web con PHP/JavaScript y juegos en Unity.
+
+## 🚀 Proyectos actuales
+
+| Proyecto | Qué es | Descarga |
+|---|---|---|
+| **Bidea** | App Android para bici, running, trail, fuerza y alimentación | [Releases](https://github.com/Markelcss/bidea-releases) |
+| **Bidea Indoor** | Versión indoor de Bidea (beta) | [Releases](https://github.com/Markelcss/bidea-indoor-releases) |
+| **Clipr** | <!-- TODO: una frase sobre qué hace Clipr --> | [Instaladores](https://github.com/Markelcss/clipr-releases) |
+
+## 🎮 Juegos
+
+- [Space Invaders (Unity 2D)](https://github.com/Markelcss/Space-Invaders-Unity2D)
+- [Asteroids](https://github.com/Markelcss/ASTEROIS)
+- [Juegalmi](https://github.com/Markelcss/Juegalmi) (PHP)
+
+## 🛠️ Tecnologías
+
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Unity](https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white)
+
+## 📫 Contacto
+
+<!-- TODO: LinkedIn, email o web -->
