@@ -4,7 +4,7 @@
 
 # Hola, soy Markel 👋
 
-Desarrollador de apps y juegos. Hago apps Android, web con PHP/JavaScript y juegos en Unity.
+Desarrollo apps para Android, Windows y la web.
 
 ## 🚀 Proyectos actuales
 
@@ -26,7 +26,6 @@ Desarrollador de apps y juegos. Hago apps Android, web con PHP/JavaScript y jueg
 ![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Unity](https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white)
 
 ## 📫 Contacto
 
