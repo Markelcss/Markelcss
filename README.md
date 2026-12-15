@@ -26,4 +26,6 @@ Desarrollador de apps y juegos. Hago apps Android, web con PHP/JavaScript y jueg
 
 ## 📫 Contacto
 
-<!-- TODO: LinkedIn, email o web -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/markelcortes/)
+[![Email](https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white)](mailto:gaaapla7@gmail.com)
+[![Web](https://img.shields.io/badge/Web-bidea.pages.dev-F38020?logo=cloudflare&logoColor=white)](https://bidea.pages.dev)
